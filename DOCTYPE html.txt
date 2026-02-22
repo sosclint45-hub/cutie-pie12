@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Meghna ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .page {
+        display: none;
+        text-align: center;
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        width: 90%;
+        max-width: 400px;
+        animation: fadeIn 0.5s ease;
+    }
+
+    .active { display: block; }
+
+    h1 { color: #ff4d6d; }
+
+    button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: #ff4d6d;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e63956;
+        transform: scale(1.05);
+    }
+
+    #page2 {
+        background: url('https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8')
+                    center/cover no-repeat;
+        color: white;
+    }
+
+    #page2 .overlay {
+        background: rgba(0,0,0,0.4);
+        padding: 30px;
+        border-radius: 20px;
+    }
+
+    .popup {
+        background: #fff0f3;
+        padding: 25px;
+        border-radius: 15px;
+        border: 2px dashed #ff4d6d;
+        font-family: 'Brush Script MT', cursive;
+        font-size: 20px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Romantic Music -->
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3" type="audio/mpeg">
+</audio>
+
+<div id="page1" class="page active">
+    <h1>Hey Meghna ❤️</h1>
+    <p>Whom you love most?? 😌</p>
+    <button onclick="nextPage(2)">a) me</button>
+    <button onclick="nextPage(2)">b) only me</button>
+    <button onclick="nextPage(2)">c) first option</button>
+    <button onclick="nextPage(2)">d) second option</button>
+</div>
+
+<div id="page2" class="page">
+    <div class="overlay">
+        <h1>Hehe Meghna 😍</h1>
+        <p>What's your favourite dish?? 🍽️</p>
+        <button onclick="nextPage(3)">a) me</button>
+        <button onclick="nextPage(3)">b) only me</button>
+        <button onclick="nextPage(3)">c) first option</button>
+        <button onclick="nextPage(3)">d) second option</button>
+    </div>
+</div>
+
+<div id="page3" class="page">
+    <div class="popup">
+        <p>
+            আমার প্রিয় Meghna ❤️<br><br>
+            তুমি আমার জীবনের সবচেয়ে সুন্দর অংশ।  
+            তোমার হাসি আমার দিনের আলো,  
+            তোমার কণ্ঠ আমার প্রিয় সুর।  
+            তুমি পাশে থাকলেই সবকিছু সম্পূর্ণ লাগে।  
+            জানো তো, তোমাকে ছাড়া কিছুই কল্পনা করতে পারি না...<br><br>
+            তুমি আমার সবকিছু 💖<br><br>
+            I Love You ❤️
+        </p>
+    </div>
+</div>
+
+<script>
+function nextPage(pageNumber) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + pageNumber).classList.add('active');
+}
+</script>
+
+</body>
+</html>
